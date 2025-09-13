@@ -1,0 +1,18 @@
+{
+  "id": "com.anime3rb.real",
+  "version": "1.0.0",
+  "name": "Anime3rb Real Player",
+  "description": "Uses iframe links from anime3rb.com — works in Stremio",
+  "type": "stream",
+  "resources": ["series"],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "anime3rb-real",
+      "name": "Anime3rb Real Episodes",
+      "url": "http://127.0.0.1:7000/anime3rb.json"
+    }
+  ],
+  "logo": "https://i.imgur.com/6R5XzQl.png",
+  "background": "https://i.imgur.com/6R5XzQl.png"
+}
